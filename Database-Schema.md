@@ -54,5 +54,4 @@
 | created_at     | datetime  | not null                  |
 | updated-at     | datetime  | not null                  |
 
-* 'groupId' references the group table
-* 'userId' references the users table
+* 'hostUserId' references the users table (user whom creates the table)
