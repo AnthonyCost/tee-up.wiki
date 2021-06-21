@@ -39,3 +39,19 @@
 
 * 'groupId' references the group table
 * 'userId' references the users table
+
+## `group`
+
+|  column name   | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| hostUserId     | integer   | not null                  |
+| secondUserId   | integer   |                           |
+| thirdUserId    | integer   |                           |
+| fourthUserId   | integer   |                           |
+| playStyle      | string(50)   | not null                  |
+| created_at     | datetime  | not null                  |
+| updated-at     | datetime  | not null                  |
+
+* 'groupId' references the group table
+* 'userId' references the users table
