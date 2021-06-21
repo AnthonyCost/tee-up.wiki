@@ -9,11 +9,16 @@
 - Users are able to see a page of all the groups they are in.
 - Users can leave a group.
 - Hosts can delete a group.
+- Host can remove a user from a group.
+- Host can update the group's information.
+
 
 ## Rounds and Reservations
 - users make a "reservation" to indicate whether they are going to be able to show up to the round or not with a green or red status.
 - users that have the red status on the reservation can be removed from the group by the host.
-- group hosts are able to schedule rounds at courses that will generate / render a round page that includes information such as the ruleset, amount of holes planned to play, and other information
+- group hosts are able to schedule rounds at courses that will generate / render a round page that includes information such as the ruleset, amount of holes planned to play, and other information.
+- round will be tied to a golf course that links to that course's site.
+
 
 
 ## Calendar on group page
@@ -33,4 +38,5 @@
 
 ## Tournaments
 - users are able to organize tournaments and groups are able to join tournaments
+- tournament size can range from 4 groups to 16 groups
 - tournaments have a host and also a limit of the amount of groups that can join to compete for the reward
