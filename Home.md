@@ -3,5 +3,5 @@ Welcome to the tee-up wiki!
 ## [Database Schema](https://github.com/AnthonyCost/tee-up/wiki/Database-Schema)
 The sequelize database schema for this project
 
-## [MVP](https://github.com/AnthonyCost/tee-up/wiki/MVP)
+## [MVP](https://github.com/AnthonyCost/tee-up/wiki/MVP-Features)
 The minimum viable product for Tee-Up
