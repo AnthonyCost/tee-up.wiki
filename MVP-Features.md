@@ -7,7 +7,8 @@
 - Users can see the individual group page that displays the information for the round they are playing.
 
 ## Rounds and Reservations
-- users make a "reservation" to indicate whether they are going to be able to show up to the round or not with a green or red status
+- users make a "reservation" to indicate whether they are going to be able to show up to the round or not with a green or red status.
+- users that have the red status on the reservation can be removed from the group by the host.
 - group hosts are able to schedule rounds at courses that will generate / render a round page that includes information such as the ruleset, amount of holes planned to play, and other information
 
 
