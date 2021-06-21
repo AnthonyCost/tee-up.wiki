@@ -22,3 +22,15 @@
 - Displays info for the upcoming round that the group will be playing
 
 # Nice to have
+
+## Google Map API
+- Shows the user where the course is located
+
+## Individual User's Profile page
+
+- User can upload a profile pic
+- User can have their own personal page that displays stats, groups they are in, preferred playstyle, and tournaments they have participated in
+
+## Tournaments
+- users are able to organize tournaments and groups are able to join tournaments
+- tournaments have a host and also a limit of the amount of groups that can join to compete for the reward
