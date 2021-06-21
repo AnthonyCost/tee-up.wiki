@@ -7,4 +7,9 @@
 - Groups by default are visible until they are filled with four players
 - Users that are "Hosts" of the group can fill out information on the group page such as playstyle, where to play, ruleset, etc.
 - Users are able to see groups that are "open" and able to join that group by clicking on a "play" button.
-- Users can see the individual group page that displays the information for the round they are playing
+- Users can see the individual group page that displays the information for the round they are playing.
+
+## Calendar on group page
+
+- Uses google calendars API
+- Displays info for the upcoming round that the group will be playing
