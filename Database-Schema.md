@@ -1,5 +1,7 @@
 ## The database schema for Tee-Up
 
+## [Database Schema] (https://dbdiagram.io/d/60cd231c0c1ff875fcd582e2)
+
 ## `users`
 
 |  column name   | data type | details                   |
