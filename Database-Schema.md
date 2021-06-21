@@ -12,3 +12,30 @@
 | hashedPassword | string    | not null                  |
 | created_at     | datetime  | not null                  |
 | updated-at     | datetime  | not null                  |
+
+## `reservation`
+
+|  column name   | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| userId         | integer   | not null                  |
+| status         | boolean   | not null                  |
+| roundId        | integer   | not null                  |
+| created_at     | datetime  | not null                  |
+| updated-at     | datetime  | not null                  |
+
+* 'roundId' references the round table
+* 'userId' references the users table
+
+## `userGroups`
+
+|  column name   | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| userId         | integer   | not null                  |
+| groupId        | integer   | not null                  |
+| created_at     | datetime  | not null                  |
+| updated-at     | datetime  | not null                  |
+
+* 'groupId' references the group table
+* 'userId' references the users table
