@@ -1,3 +1,4 @@
+# Necessary
 
 ## Groups and Joining Groups
 - Users are able to create groups in which they are the host.
@@ -19,3 +20,5 @@
 
 - Uses google calendars API
 - Displays info for the upcoming round that the group will be playing
+
+# Nice to have
