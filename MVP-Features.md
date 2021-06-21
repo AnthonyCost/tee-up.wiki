@@ -5,6 +5,9 @@
 - Users that are "Hosts" of the group can fill out information on the group page such as playstyle, where to play, ruleset, etc.
 - Users are able to see groups that are "open" and able to join that group by clicking on a "play" button.
 - Users can see the individual group page that displays the information for the round they are playing.
+- Users are able to see a page of all the groups they are in.
+- Users can leave a group.
+- Hosts can delete a group.
 
 ## Rounds and Reservations
 - users make a "reservation" to indicate whether they are going to be able to show up to the round or not with a green or red status.
