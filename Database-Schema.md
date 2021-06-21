@@ -46,9 +46,6 @@
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
 | hostUserId     | integer   | not null                  |
-| secondUserId   | integer   |                           |
-| thirdUserId    | integer   |                           |
-| fourthUserId   | integer   |                           |
 | playStyle      | string(50)   | not null                  |
 | description      | text   |                   |
 | created_at     | datetime  | not null                  |
