@@ -55,3 +55,19 @@
 | updated-at     | datetime  | not null                  |
 
 * 'hostUserId' references the users table (user whom creates the table)
+
+## `golfCourse`
+
+|  column name   | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| name           | string(50)   | not null    |
+| url            | string(100)  | not null    |
+| address       | string(50)  | not null    |
+| city           | string(50)   | not null    |
+|state          | string(50)  | not null    |
+|zipcode          | string(50)   | not null    |
+| lat       | decimal   | not null    |
+| lng            | decimal  | not null    |
+| created_at     | datetime  | not null                  |
+| updated-at     | datetime  | not null                  |
