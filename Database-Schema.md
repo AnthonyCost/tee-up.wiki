@@ -71,3 +71,19 @@
 | lng            | decimal  | not null    |
 | created_at     | datetime  | not null                  |
 | updated-at     | datetime  | not null                  |
+
+## `round`
+
+|  column name   | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| courseId     | integer   | not null                  |
+| groupId   | integer   |       not null                    |
+| ruleset   | string(35)  |                           |
+| startTime  | datetime   |        not null                   |
+| holes      | numeric  | not null                  |
+| created_at     | datetime  | not null                  |
+| updated-at     | datetime  | not null                  |
+
+* 'groupId' references the group table
+* 'courseId' references the course table
