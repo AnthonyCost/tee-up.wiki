@@ -45,6 +45,7 @@
 | hostUserId     | integer   | not null                  |
 | playStyle      | string(50)   | not null                  |
 | description      | text   |                   |
+| groupName      | string(50)   | not null                  |
 | created_at     | datetime  | not null                  |
 | updated-at     | datetime  | not null                  |
 
