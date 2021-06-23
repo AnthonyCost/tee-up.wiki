@@ -1,4 +1,4 @@
-![Database Schema](https://user-images.githubusercontent.com/35717793/122966670-7045fc80-d33e-11eb-8076-ecff6668b813.png)
+![Database Schema](https://user-images.githubusercontent.com/35717793/123139318-f29bf280-d40a-11eb-97f5-4bdb6316298e.png)
 ## `users`
 
 |  column name   | data type | details                   |
@@ -46,6 +46,7 @@
 | playStyle      | string(50)   | not null                  |
 | description      | text   |                   |
 | groupName      | string(50)   | not null                  |
+| imageUrl      | string(255)   |                 |
 | created_at     | datetime  | not null                  |
 | updated-at     | datetime  | not null                  |
 
